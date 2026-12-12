@@ -1,0 +1,166 @@
+:root {
+  --paper: #f3f2ef;
+  --ink: #141414;
+  --muted: #4e4c48;
+  --rule: rgba(20, 20, 20, 0.22);
+  --limit: rgba(20, 20, 20, 0.55);
+  --serif-display: "Sitka Display", "Palatino Linotype", Palatino, Georgia, serif;
+  --serif-text: "Sitka Text", "Palatino Linotype", Palatino, Georgia, serif;
+  --sans: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  --pad-x: clamp(1.25rem, 3.6vw, 3.75rem);
+  --pad-y: clamp(1.2rem, 2.6vh, 2.1rem);
+  --approach: clamp(2.75rem, 4.2vw, 4.5rem);
+  --title-size: clamp(2.65rem, 5.05vw, 5.75rem);
+  --text-gap: clamp(1.75rem, 3vw, 3.25rem);
+  --pad-b: clamp(1.75rem, 5vh, 3.25rem);
+  --title-size: clamp(1.85rem, 5.8vw, 5.5rem);
+  --gap: clamp(1.15rem, 2.4vw, 2.5rem);
+}
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  overflow-x: clip;
+}
+body {
+  color: var(--ink);
+  font-family: var(--sans);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+::selection {
+  background: var(--ink);
+  color: var(--paper);
+}
+.hero {
+  min-height: 100vh;
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  padding: var(--pad-y) var(--pad-x) clamp(1.75rem, 4.5vh, 3.25rem);
+  padding: clamp(1.2rem, 2.6vh, 2.1rem) var(--pad-x) var(--pad-b);
+  overflow: hidden;
+}
+.hero__mast {
+  border-bottom: 1px solid var(--rule);
+  padding-bottom: 1.15rem;
+}
+.hero__brand {
+  margin: 0;
+  padding-bottom: 1.15rem;
+  border-bottom: 1px solid var(--rule);
+  font-family: var(--serif-text);
+  font-size: 1.35rem;
+  font-size: clamp(1.2rem, 1.5vw, 1.4rem);
+  line-height: 1;
+  letter-spacing: 0.01em;
+  letter-spacing: 0.012em;
+}
+.hero__stage {
+  flex: 1;
+  display: grid;
+  grid-template-columns: minmax(0, max-content) var(--approach) minmax(2.75rem, 1fr);
+  grid-template-rows: minmax(2.5rem, 1fr) auto auto auto;
+  min-height: 0;
+}
+.hero__title {
+  grid-column: 1;
+  grid-row: 2;
+  margin: 0;
+  max-width: 10.6em;
+  padding-right: var(--text-gap);
+  margin: auto 0 0;
+  max-width: none;
+  font-family: var(--serif-display);
+  font-size: var(--title-size);
+  font-weight: 400;
+  line-height: 0.96;
+  letter-spacing: -0.018em;
+  text-wrap: balance;
+  line-height: 1.02;
+  letter-spacing: -0.022em;
+}
+.hero__to {
+  display: flex;
+  align-items: center;
+  margin-right: calc(-1 * var(--pad-x));
+}
+.hero__to-text,
+.hero__rest {
+  display: block;
+}
+.hero__rest {
+  width: max-content;
+  max-width: 100%;
+  padding-top: 0.04em;
+}
+/* Limit at the end of the first line; the stroke continues off the page. */
+.mark {
+  position: relative;
+  flex: 1 0 2.25rem;
+  height: 1px;
+  margin-left: var(--gap);
+  background: var(--ink);
+}
+.mark::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 1px;
+  height: 0.42em;
+  background: var(--ink);
+}
+.hero__lead {
+  grid-column: 1;
+  grid-row: 3;
+  margin: clamp(1.35rem, 2.4vh, 1.85rem) 0 0;
+  max-width: 34em;
+  padding-right: var(--text-gap);
+  margin: clamp(1.35rem, 2.6vh, 1.9rem) 0 0;
+  font-family: var(--serif-text);
+  font-size: clamp(1.02rem, 1.25vw, 1.15rem);
+  font-size: clamp(1rem, 1.15vw, 1.125rem);
+  line-height: 1.55;
+  color: var(--muted);
+}
+.hero__actions {
+  grid-column: 1;
+  grid-row: 4;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: clamp(1.75rem, 3.4vh, 2.65rem);
+  padding-right: var(--text-gap);
+  margin-top: clamp(1.65rem, 3.2vh, 2.5rem);
+}
+.mark {
+    display: block;
+    position: relative;
+    order: 2;
+    height: 5.5rem;
+    margin-top: 1.5rem;
+  }
+  .mark__limit {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    right: 3.5rem;
+    width: 1px;
+    margin: 0;
+  }
+  .mark__horizon {
+    position: absolute;
+    top: 50%;
+    right: calc(-1 * var(--pad-x));
+    left: 12%;
+    width: auto;
+    height: 1px;
+    margin: 0;
+  }

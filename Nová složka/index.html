@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Za Horizontem</title>
+  <meta name="description" content="Tvoříme weby a digitální zážitky, které pomáhají hotelům vyniknout, oslovit nové hosty a získávat více přímých rezervací.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,460;0,9..144,560;1,9..144,460;1,9..144,560&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/hero.css">
+</head>
+<body>
+  <main>
+    <section class="hero" id="uvod" aria-labelledby="hero-title">
+      <div class="hero__bg" aria-hidden="true">
+        <div class="hero__wash"></div>
+        <div class="hero__glow"></div>
+        <div class="hero__arc"></div>
+        <div class="hero__arc hero__arc--inner"></div>
+        <div class="hero__hair"></div>
+        <div class="hero__gutter"></div>
+        <svg class="hero__grain" xmlns="http://www.w3.org/2000/svg">
+          <filter id="hero-grain">
+            <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="4" stitchTiles="stitch"></feTurbulence>
+          </filter>
+          <rect width="100%" height="100%" filter="url(#hero-grain)"></rect>
+        </svg>
+      </div>
+
+      <div class="hero__top">
+        <p class="logo">
+          <span class="logo__mark" aria-hidden="true"></span>
+          <span class="logo__words">
+            <span class="logo__agency">Agentura</span>
+            <span class="logo__name">Za Horizontem</span>
+          </span>
+        </p>
+        <p class="hero__index">
+          <span class="hero__index-no">04</span>
+          <span class="hero__index-copy">Hotel Aurum<span>Web a přímé rezervace</span></span>
+        </p>
+      </div>
+
+      <div class="hero__layout">
+        <div class="hero__copy">
+          <p class="hero__kicker">Digitální partner pro hotelnictví</p>
+          <h1 id="hero-title" class="hero__title">
+            <span class="line"><span>Vaše značka.</span></span>
+            <span class="line line--soft"><span>Nový horizont.</span></span>
+          </h1>
+          <div class="hero__rule" aria-hidden="true"></div>
+          <p class="hero__lead">Tvoříme weby a digitální zážitky, které pomáhají hotelům vyniknout, oslovit nové hosty a získávat více přímých rezervací.</p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#spoluprace">POJĎME SPOLUPRACOVAT</a>
+            <a class="btn btn--text" href="#sluzby">
+              PROHLÉDNOUT SLUŽBY
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M4 12h15"></path>
+                <path d="M13 6l6 6-6 6"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero__stage" aria-hidden="true">
+          <div class="slot slot--rooms" data-depth="24">
+            <div class="enter" style="--delay: 0.55s">
+              <div class="drift drift--a">
+                <article class="fragment device device--rooms">
+                  <header class="fragment__bar">
+                    <span>Aurum</span>
+                    <span>Pokoje</span>
+                  </header>
+                  <div class="fragment__media">
+                    <img src="images/suite.jpg" alt="">
+                  </div>
+                  <div class="fragment__body">
+                    <p class="fragment__kicker">Apartmá</p>
+                    <h2>Aurum Suite</h2>
+                    <p>46 m² · vana u okna · ticho</p>
+                    <div class="fragment__row">
+                      <strong>od 7 200 Kč</strong>
+                      <span>Detail</span>
+                    </div>
+                  </div>
+                </article>
+              </div>
+            </div>
+          </div>
+
+          <div class="slot slot--desktop" data-depth="8">
+            <div class="enter" style="--delay: 0.28s">
+              <article class="device device--desktop">
+                <div class="browser">
+                  <span class="browser__dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                  <span class="browser__url">aurum-hotel.cz</span>
+                  <span class="browser__live">Živý web</span>
+                </div>
+                <div class="vd">
+                  <header class="vd-nav">
+                    <p class="vd-brand">Aurum <em>Hotel</em></p>
+                    <p class="vd-links"><span>Pokoje</span><span>Wellness</span><span>Restaurace</span><span>Zahrada</span></p>
+                    <p class="vd-reserve">Rezervovat</p>
+                  </header>
+                  <div class="vd-hero">
+                    <img src="images/architecture.jpg" alt="" fetchpriority="high">
+                    <div class="vd-hero__shade"></div>
+                    <div class="vd-hero__copy">
+                      <p class="vd-kicker">Design hotel · otevřeno celoročně</p>
+                      <p class="vd-title">Večer u vody.</p>
+                      <p class="vd-sub">Osmnáct pokojů, spa a kuchyně otevřená k hladině.</p>
+                    </div>
+                    <div class="vd-book">
+                      <p><span>Příjezd</span><strong>12. června</strong></p>
+                      <p><span>Odjezd</span><strong>15. června</strong></p>
+                      <p><span>Hosté</span><strong>2 dospělí</strong></p>
+                      <p class="vd-book__go">Zjistit cenu</p>
+                    </div>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <div class="slot slot--well" data-depth="-18">
+            <div class="enter" style="--delay: 0.7s">
+              <div class="drift drift--b">
+                <article class="fragment device device--well">
+                  <header class="fragment__bar">
+                    <span>Aurum</span>
+                    <span>Wellness</span>
+                  </header>
+                  <div class="fragment__media fragment__media--tall">
+                    <img src="images/wellness.jpg" alt="">
+                  </div>
+                  <div class="fragment__body">
+                    <p class="fragment__kicker">Rituál</p>
+                    <h2>Ticho</h2>
+                    <p>Koupel, sauna a 80 minut bez hodinek.</p>
+                  </div>
+                </article>
+              </div>
+            </div>
+          </div>
+
+          <div class="slot slot--dine" data-depth="16">
+            <div class="enter" style="--delay: 0.82s">
+              <div class="drift drift--c">
+                <article class="fragment fragment--menu device device--dine">
+                  <div class="fragment__media">
+                    <img src="images/dining.jpg" alt="">
+                  </div>
+                  <div class="fragment__body">
+                    <p class="fragment__kicker">Restaurace</p>
+                    <h2>Večeře u vody</h2>
+                    <ul class="menu">
+                      <li><span>Pstruh, kopr</span><em>420</em></li>
+                      <li><span>Jelení hřbet</span><em>590</em></li>
+                      <li><span>Med a tymián</span><em>210</em></li>
+                    </ul>
+                  </div>
+                </article>
+              </div>
+            </div>
+          </div>
+
+          <div class="slot slot--phone" data-depth="28">
+            <div class="enter" style="--delay: 0.96s">
+              <div class="drift drift--d">
+                <article class="device device--phone">
+                  <div class="phone">
+                    <div class="phone__status">
+                      <span>21:14</span>
+                      <span class="phone__island"></span>
+                      <span>5G</span>
+                    </div>
+                    <div class="phone__nav">
+                      <strong>Aurum</strong>
+                      <span class="phone__burger" aria-hidden="true"><i></i><i></i></span>
+                    </div>
+                    <div class="phone__hero">
+                      <img src="images/architecture.jpg" alt="">
+                      <p>Večer u vody.</p>
+                    </div>
+                    <div class="phone__book">
+                      <p class="phone__label">Rezervace pobytu</p>
+                      <p class="phone__field"><span>Příjezd</span><strong>12. 6. 2026</strong></p>
+                      <p class="phone__field"><span>Odjezd</span><strong>15. 6. 2026</strong></p>
+                      <p class="phone__field"><span>Hosté</span><strong>2 dospělí</strong></p>
+                      <p class="phone__cta">Rezervovat</p>
+                      <p class="phone__note">Přímá cena bez provize</p>
+                    </div>
+                  </div>
+                </article>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <script src="js/hero.js"></script>
+</body>
+</html>
